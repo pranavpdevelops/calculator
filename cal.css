@@ -1,0 +1,91 @@
+body{
+    background-color: rgb(195, 233, 254);
+}
+
+
+.d1{
+    background-color: rgb(251, 250, 249);
+    padding: 30px;
+    margin: auto;
+    width: 350px;
+    height: 400px;
+    position: relative;
+    left: -140px;
+    bottom: -100px;
+    border-radius: 30px;
+}
+#btn{
+    background-color: rgb(129, 197, 2);
+    color: black;
+    position: relative;
+    bottom: -20px;
+    width: 180px;
+    height: 30px;
+    border:none;
+    border-radius: 20px;
+}
+.in{
+    display: flex;
+   
+}
+#inp2{
+    width: 100px;
+    height: 20px;
+    position: relative;
+    top: 40px;
+    right: 90px;
+}
+#inp3{
+    width: 100px;
+    height: 20px;
+    position: relative;
+    top: -10px;
+    
+}
+#inp1{
+    width: 240px;
+}
+.rate{
+    position: relative;
+    right: 60px;
+}
+.m{
+    position: relative;
+    bottom: 20px;
+}
+.re{
+    border: 1px solid rgb(174, 169, 169);
+ width: 240px;
+height: 25px;
+}
+.int{
+ border: 1px solid rgb(185, 183, 183);
+ width: 240px;
+height: 25px;
+position: relative;
+top: 10px;
+
+}
+.d2{
+       background-color: rgba(14, 32, 56, 0.981);
+    padding: 30px;
+    margin: auto;
+    width: 320px;
+    height: 400px;
+    position: relative;
+    left: 200px;
+    bottom: 360px;
+    border-radius: 0px 20px 20px 60px;
+    
+}
+.d21{
+    position: relative;
+    top: 110px;
+}
+.img{
+    width: 100px;
+    height: 100px;
+    position: relative;
+    left: 110px;
+    bottom: -100px;
+}
